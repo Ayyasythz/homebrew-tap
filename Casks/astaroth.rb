@@ -1,6 +1,6 @@
 cask "astaroth" do
-  version "0.1.1"
-  sha256 "b19bbfc392f9af27e4540514eb4f4e7d4c5be6e9cff30568a54576c9d336a302"
+  version "0.1.2"
+  sha256 "7d0dc2526bd3572aab48ae598b14015f1ecb85c0fe859f65b1a11c6fac69598d"
 
   url "https://github.com/Ayyasythz/astaroth/releases/download/v#{version}/Astaroth_#{version}_aarch64.zip"
   name "Astaroth"
