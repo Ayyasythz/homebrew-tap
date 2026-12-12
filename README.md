@@ -9,7 +9,7 @@ brew install --cask Ayyasythz/tap/astaroth
 
 | Formula | Description |
 |---|---|
-| [`bael`](https://github.com/Ayyasythz/bael) | Pre-install guard that blocks malicious take-home test repos and npm packages before their code runs |
+| [`bael`](https://github.com/Ayyasythz/bael) | Pre-install guard for npm, pip, cargo, go and more that blocks malicious repos and packages before their code runs |
 
 | Cask | Description |
 |---|---|
