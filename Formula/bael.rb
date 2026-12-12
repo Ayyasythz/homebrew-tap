@@ -1,8 +1,8 @@
 class Bael < Formula
-  desc "Pre-install guard that blocks malicious take-home test repos and npm packages"
+  desc "Pre-install guard that blocks malicious repos and packages"
   homepage "https://github.com/Ayyasythz/bael"
-  url "https://github.com/Ayyasythz/bael/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "47872b880570a85f18736b8befb4942530cb10afa8bdf2e1c63452512fc0036e"
+  url "https://github.com/Ayyasythz/bael/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "800edbbd7e912b19793615610215250467edeba3a8a0a4b1414523c9802ab737"
   license "MIT"
 
   depends_on "node"
@@ -21,7 +21,7 @@ class Bael < Formula
     <<~EOS
       bael does nothing until you install its shims and git hook:
         bael setup
-      then add the line it prints to the end of ~/.zshrc.
+      Run it again after upgrading or installing a new package manager.
     EOS
   end
 
